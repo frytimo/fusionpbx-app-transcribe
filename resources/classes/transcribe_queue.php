@@ -16,9 +16,9 @@ if (!class_exists('transcribe_queue')) {
 		private $app_name;
 		private $app_uuid;
 		private $name;
-		private $table;
-		private $toggle_field;
-		private $toggle_values;
+		protected $table;
+		protected $toggle_field;
+		protected $toggle_values;
 		private $location;
 
 		/**
@@ -236,4 +236,3 @@ if (!class_exists('transcribe_queue')) {
 	}
 }
 
-?>
