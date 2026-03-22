@@ -14,4 +14,4 @@ $apps[$x]['menu'][0]['category'] = 'internal';
 $apps[$x]['menu'][0]['path'] = '/app/transcribe/transcribe_queue.php';
 $apps[$x]['menu'][0]['groups'][] = 'superadmin';
 
-?>
+
